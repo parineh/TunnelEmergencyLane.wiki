@@ -77,8 +77,7 @@ Sample images of vehicles that have violated the emergency lane rules will be pr
 
 sample output of the system in the first phase of the project:
 ![image](https://github.com/parineh/TunnelEmergencyLane/assets/88362316/5d1025d3-f580-456a-98f9-bd8021ef5957)
-![image](https://github.com/parineh/TunnelEmergencyLane/assets/88362316/5d1025d3-f580-456a-98f9-bd8021ef5957)
-![image](https://github.com/parineh/TunnelEmergencyLane/assets/88362316/5d1025d3-f580-456a-98f9-bd8021ef5957)
+
 
 
 This comprehensive and technologically advanced system ensures the strict enforcement of emergency lane regulations, thereby enhancing overall tunnel safety and compliance.
