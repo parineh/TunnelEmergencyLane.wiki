@@ -54,10 +54,10 @@ The system incorporates sophisticated license plate recognition software, develo
 ## 4. Software Configuration:
 The preparation and configuration of the software for emergency lane control involve several critical steps:
 
-    Integrating the cameras with the software.
-    Defining necessary parameters for the cameras, such as frame rate settings.
-    Graphically delineating the emergency lane areas within the software interface.
-    Configuring additional parameters such as image storage locations, image retention periods, and other relevant settings.
+- Integrating the cameras with the software.
+- Defining necessary parameters for the cameras, such as frame rate settings.
+- Graphically delineating the emergency lane areas within the software interface.
+- Configuring additional parameters such as image storage locations, image retention periods, and other relevant settings.
 
 ## 5. Sample Images of Violating Vehicles:
 Sample images of vehicles that have violated the emergency lane rules will be provided to illustrate the system’s capability in capturing and documenting such incidents effectively.
